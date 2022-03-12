@@ -1,21 +1,21 @@
 
 ***
-**#  * Roles** 
+ Roles
 ***
 
-**# * Meetings**
+ Meetings
 ***
 
-**# * Highlights**
+Highlights
 ***
 
-**# * Functional Requirements**
+Functional Requirements
 ***
 
-**# * ER**
+ER
 ***
 
-**# * UX**
+UX
 ***
 
-**# * WorkPackage PERT chart**
+WorkPackage PERT chart
