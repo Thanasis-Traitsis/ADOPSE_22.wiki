@@ -1,4 +1,4 @@
-# Sprint 1 :runner:
+# Sprint 1
 ### 1. 12/03/2022 (1,5 ώρες) 
 * Γνωριμία 
 * Δημιουργία Facebook group chat
